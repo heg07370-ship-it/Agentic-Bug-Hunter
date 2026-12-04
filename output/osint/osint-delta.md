@@ -1,6 +1,6 @@
 # GitHub OSINT delta
 
-Generated: 2026-12-03T09:49:31Z
+Generated: 2026-12-04T08:36:37Z
 Organizations: Tawffik
 Signals: 0
 
